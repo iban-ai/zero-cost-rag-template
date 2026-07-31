@@ -1,5 +1,7 @@
 # Zero-Cost RAG Template
 
+Built by [Ibán López](https://github.com/iban-ai) • [View Portfolio](https://github.com/iban-ai/minimalist-ai-portfolio)
+
 This is a Next.js template demonstrating a **Hybrid Retrieval-Augmented Generation (RAG)** architecture. It drastically reduces API costs by vectorizing documents and queries locally for free, while relying on powerful cloud LLMs only for the final text generation.
 
 ## 🚀 Features

@@ -110,7 +110,7 @@ function RagChat() {
           )}
         </div>
 
-        <form onSubmit={onSubmit} className="relative mt-auto">
+        <form onSubmit={onSubmit} className="relative mt-auto mb-4">
           <input
             autoFocus
             type="text"
@@ -127,6 +127,10 @@ function RagChat() {
             <Zap className="w-4 h-4" />
           </button>
         </form>
+
+        <div className="text-center text-xs text-white/30 pb-4">
+          Architected by <a href="https://github.com/iban-ai" target="_blank" className="hover:text-white/80 transition-colors">Ibán López</a> • <a href="https://github.com/iban-ai/zero-cost-rag-template" target="_blank" className="hover:text-white/80 transition-colors">GitHub Repository</a>
+        </div>
       </div>
     </div>
   );
