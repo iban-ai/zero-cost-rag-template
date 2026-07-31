@@ -191,8 +191,8 @@ function SetupStepper({ onComplete }: { onComplete: () => void }) {
                   <h2 className="text-lg font-medium">Supabase pgvector</h2>
                 </div>
                 <div className="space-y-4">
-                  <Input label="Project URL" value={form.supabaseUrl} onChange={v => setForm({ ...form, supabaseUrl: v })} placeholder="https://..." />
-                  <Input label="Service Role Key (Bypasses RLS)" value={form.supabaseKey} onChange={v => setForm({ ...form, supabaseKey: v })} type="password" />
+                  <Input label="Project URL" value={form.supabaseUrl} onChange={(v: string) => setForm({ ...form, supabaseUrl: v })} placeholder="https://..." />
+                  <Input label="Service Role Key (Bypasses RLS)" value={form.supabaseKey} onChange={(v: string) => setForm({ ...form, supabaseKey: v })} type="password" />
                 </div>
                 <Button onClick={() => setStep(2)} disabled={!form.supabaseUrl || !form.supabaseKey} className="mt-8 w-full" />
               </motion.div>
@@ -205,7 +205,7 @@ function SetupStepper({ onComplete }: { onComplete: () => void }) {
                   <h2 className="text-lg font-medium">DeepSeek Generation</h2>
                 </div>
                 <div className="space-y-4">
-                  <Input label="API Key" value={form.deepseekKey} onChange={v => setForm({ ...form, deepseekKey: v })} type="password" placeholder="sk-..." />
+                  <Input label="API Key" value={form.deepseekKey} onChange={(v: string) => setForm({ ...form, deepseekKey: v })} type="password" placeholder="sk-..." />
                   <p className="text-xs text-white/40 mt-2">Used strictly for generation. Embeddings run locally via Transformers.js.</p>
                 </div>
                 <div className="flex space-x-3 mt-8">
@@ -222,8 +222,8 @@ function SetupStepper({ onComplete }: { onComplete: () => void }) {
                   <h2 className="text-lg font-medium">Upstash Rate Limiter</h2>
                 </div>
                 <div className="space-y-4">
-                  <Input label="Redis REST URL" value={form.redisUrl} onChange={v => setForm({ ...form, redisUrl: v })} placeholder="https://..." />
-                  <Input label="Redis REST Token" value={form.redisToken} onChange={v => setForm({ ...form, redisToken: v })} type="password" />
+                  <Input label="Redis REST URL" value={form.redisUrl} onChange={(v: string) => setForm({ ...form, redisUrl: v })} placeholder="https://..." />
+                  <Input label="Redis REST Token" value={form.redisToken} onChange={(v: string) => setForm({ ...form, redisToken: v })} type="password" />
                 </div>
                 <div className="flex space-x-3 mt-8">
                   <Button onClick={() => setStep(2)} variant="secondary" text="Back" />
