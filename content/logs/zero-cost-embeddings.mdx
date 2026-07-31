@@ -1,0 +1,20 @@
+---
+title: "The Architecture of Zero-Cost Embeddings"
+publishedAt: "2026-08-01"
+summary: "How to build a robust RAG pipeline without paying for embedding tokens."
+tags: ["AI Operations", "RAG", "Next.js"]
+---
+
+# The Architecture of Zero-Cost Embeddings
+
+Building a Retrieval-Augmented Generation (RAG) system doesn't have to break the bank. By combining a free local embedding model like `Transformers.js` with a robust LLM generation endpoint like DeepSeek, you can drastically reduce your API costs.
+
+### The Problem with Cloud Embeddings
+
+When you use a cloud provider to vectorize your entire knowledge base, you pay twice: once when you ingest the data, and again every time a user asks a question. 
+
+### The Solution: Local Inference
+
+By utilizing `@xenova/transformers`, we can run the `all-MiniLM-L6-v2` model directly in our Node.js runtime. This creates 384-dimensional vectors that we can store in Supabase via the `pgvector` extension.
+
+This repository serves as a blueprint for that exact architecture.
